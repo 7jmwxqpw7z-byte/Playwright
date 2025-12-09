@@ -16,4 +16,12 @@ export class HeaderPage {
     async clickMenuButton(): Promise<void> {
         await this.locator.locator('//button[@id="react-burger-menu-btn"]').click();
     }
+
+    async checkIfMenuIsVisible(): Promise<boolean> {
+        return await this.locator.locator('//a[@id="logout_sidebar_link"]').isVisible();
+    }
+
+    async clickLogoutButton(): Promise<void> {
+        await this.locator.locator('//a[@id="logout_sidebar_link"]').click();
+    }
 }
