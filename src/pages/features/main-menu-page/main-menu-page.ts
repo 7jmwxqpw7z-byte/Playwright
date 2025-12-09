@@ -9,7 +9,5 @@ export class MainMenuPage {
         return new MainMenuPage(locator);
     }
 
-    async isLogoVisible(): Promise<boolean> {
-        return await this.locator.locator('//div[@class="app_logo"]').isVisible();
-    }
+
 }

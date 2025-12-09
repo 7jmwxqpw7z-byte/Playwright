@@ -1,8 +1,8 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from '../src/pages/login-page/login-page';
+import { LoginPage } from '../src/pages/features/login-page/login-page';
 
 
-test('Login Page - set login and password', async ({ page }) => {
+test('Checking if login to app is possible', async ({ page }) => {
 
     const loginPage = LoginPage.of(page.locator('//div[@class="login_wrapper-inner"]')); 
     
